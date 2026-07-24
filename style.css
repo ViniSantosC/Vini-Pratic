@@ -103,7 +103,7 @@ header {
   transform: scale(1.1) translateX(2px);
 }
 .btn2 {
-  background: linear-gradient(90deg, #d6055c, #8b5cf6);
+  background: linear-gradient(90deg, #05b0d6, #8b5cf6);
 
   color: white;
 
@@ -217,6 +217,7 @@ header {
 }
 .titulo {
     color: aliceblue;
+    
 }
 .flex1 {
     display: flex;
@@ -281,7 +282,7 @@ border-bottom: ;
     font-weight: 400;
     border-bottom:1px solid rgba(255,255,255,.08);
 }
-.lin {
+.html {
    background:rgba(45,212,255,.12);
 
 color:#2DD4FF;
@@ -298,7 +299,7 @@ border:1px solid rgba(45,212,255,.35);
 
     font-weight:600;
 }
-.pro {
+.con {
     padding:.45rem 1rem;
 
 border-radius:999px;
@@ -309,4 +310,72 @@ color:#22C55E;
 border:1px solid rgba(45, 255, 73, 0.35);
 
 font-weight:600;
+}
+
+.css {
+   background:rgba(45,212,255,.12);
+
+color:#2DD4FF;
+
+border:1px solid rgba(45,212,255,.35);
+    align-items: center;
+    text-align: center;
+
+    padding:.45rem .9rem;
+
+  border-radius: 2rem;
+
+    font-size:1rem;
+
+    font-weight:600;
+}
+.andamento {
+    padding:.45rem 1rem;
+
+border-radius:999px;
+
+background:rgba(34,197,94,.15);
+
+color:#22C55E;
+border:1px solid rgba(45, 255, 73, 0.35);
+
+font-weight:600;
+}
+
+.javascript {
+   background:rgba(45,212,255,.12);
+
+color:#2DD4FF;
+
+border:1px solid rgba(45,212,255,.35);
+    align-items: center;
+    text-align: center;
+
+    padding:.45rem .9rem;
+
+  border-radius: 2rem;
+
+    font-size:1rem;
+
+    font-weight:600;
+}
+.não {
+    padding:.45rem 1rem;
+
+border-radius:999px;
+
+background:rgba(34,197,94,.15);
+
+color:#22C55E;
+border:1px solid rgba(45, 255, 73, 0.35);
+
+font-weight:600;
+}
+
+footer h3 {
+   font-family: "Instrument", sans-serif;
+  font-weight: 200;
+  text-align: center;
+  font-style: italic;
+  color: #b8b5d4;
 }
